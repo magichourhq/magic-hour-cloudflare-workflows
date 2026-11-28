@@ -19,6 +19,7 @@ export class MagicHourMedia extends WorkflowEntrypoint<Env, Params> {
       ...init,
       headers: {
         Authorization: `Bearer ${this.env.MAGIC_HOUR_API_KEY}`,
+        "X-MagicHour-Source": "cloudflare-workflows",
         "Content-Type": "application/json",
       },
       redirect: "manual",
